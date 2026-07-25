@@ -75,3 +75,5 @@ def default_value():
 d4 = defaultdict(default_value)
 print(d4["missing"])  # N/A
 ```
+
+8 元组中的元素不允许修改或删除，但是元组可以进行拼接组合，`tup1 = tup2 + ('anv','faif')`
