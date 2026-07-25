@@ -1,0 +1,6 @@
+1 在python中，append函数和pop函数就相当于其它语言中的push函数和pop函数，python中没有push函数。
+2 可以通过pop(0)实现队列头元素的删除，配合append函数实现队列
+3 设计26位字符的id card，记录每个字母出现的次数：ord(p[i]) - 97(这个仅用于小写字母，26位的数组),这个card要求全部一致，如果要求包含这么多字母，多的没关系呢？
+4 关于堆（最小树）的使用，可以用于记录目前位置的最小值，在成员发生变动时，不用大规模地重新计算。
+5 性能上，list 的 in 是O(n)，而set和dict的in是O(1)
+6 from collections import Counter, defaultdict
